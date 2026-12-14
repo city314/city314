@@ -11,26 +11,26 @@
 
 ## 💫 About Me
 
-I'm a full stack developer. I like starting from a workflow people already have, like a sales team pricing by hand or a teacher running a quiz on paper, and turning it into software they'll actually keep using.
+I'm a full stack developer. I like starting from a workflow people already have, like a sales team answering quote requests by hand or a teacher running a quiz on paper, and turning it into software they'll actually keep using.
 
-- 🔭 I work across the stack: **React · TypeScript · Node/Hono · PostgreSQL (Supabase)**, deployed to the edge on **Cloudflare Workers**
+- 🔭 I work across the stack: **React · TypeScript · Node · PostgreSQL (Supabase)**, deployed to the edge on **Cloudflare Workers**, plus **WordPress / WooCommerce** for business sites
 - 🔐 I keep the important rules on the server: grading, pricing and access live in the database behind row-level security, not in client code
 - 📊 I also enjoy the data side: **reporting, business intelligence and process optimization**
-- 🌱 Right now I'm going deeper into **system design** and **data modelling**, while rebuilding a product configurator as a typed monorepo
-- 💬 Ask me about keeping a classroom of cheap laptops in sync with one server clock, or replacing a quoting spreadsheet with a real product
+- 🌱 Right now I'm going deeper into **system design** and **data modelling**
+- 💬 Ask me about keeping a classroom of cheap laptops in sync with one server clock, or running a multilingual business site that sales teams actually use
 - 📫 Reach me at **lecongtuan03012004@gmail.com**
 
 ---
 
 ## 🚀 Featured Projects
 
-Two are live in production and Flexiiform is in active development. All source code is private, so the links go to the running sites.
+All three are live in production. The source code is private, so the links go to the running sites.
 
-### 📐 Flexiiform · *product configurator & quoting, in active development*
+### 🏗️ [Flexiiform](https://flexiiform.vn/) · *client project, build & delivery*
 
-A configurator and quoting app for modular shade and tensile structures. Users pick a product family (FlexiiSpan, FlexiiWave, FlexiiModule…), set dimensions and options, and get a 3D preview and a draft quote. The geometry engine is separate from the 3D layer, so updating the renderer never changes the numbers that drive the price. Pricing depends on the user's role, and access is enforced with Postgres row-level security. Usage tracking is consent-based, in line with Vietnam's 2025 data-protection law.
+A company website and product catalogue for a tensile-membrane canopy manufacturer. It runs in **five languages (VI / EN / KO / TH / ZH)** for customers across Asia, and the international domain redirects to one main site so SEO isn't split across copies.
 
-`TypeScript` `React` `Cloudflare Workers` `Hono` `Supabase (Postgres + RLS)` `three.js` `Zod` `Vitest`
+`WordPress` `WooCommerce` `PHP` `i18n (5 languages)`
 
 ### ⛺ [Wild Duck Glamping Tent](https://glampingtent.vn/) · *client project, build & delivery*
 
@@ -49,57 +49,15 @@ The server decides everything: Postgres functions grade the answers, and game ph
 
 ## 🛠️ Tech Stack
 
-**Frontend**
+| | |
+|:--|:--|
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,ts,js,vite,bootstrap" height="36" alt="React, TypeScript, JavaScript, Vite, Bootstrap" /> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,php,wordpress" height="36" alt="Node.js, Express, PHP, WordPress" /> |
+| **Data** | <img src="https://skillicons.dev/icons?i=postgres,supabase,mongodb" height="36" alt="PostgreSQL, Supabase, MongoDB" /> |
+| **Cloud & DevOps** | <img src="https://skillicons.dev/icons?i=cloudflare,vercel,aws,docker,githubactions" height="36" alt="Cloudflare, Vercel, AWS, Docker, GitHub Actions" /> |
+| **Tools** | <img src="https://skillicons.dev/icons?i=git,postman" height="36" alt="Git, Postman" /> |
 
-<p align="left">
-  <img src="https://img.shields.io/badge/React-%2361DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
-  <img src="https://img.shields.io/badge/TypeScript-%233178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Vite-%23646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
-  <img src="https://img.shields.io/badge/JavaScript-%23F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Three.js-%23000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js" />
-  <img src="https://img.shields.io/badge/Bootstrap-%237952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
-</p>
-
-**Backend & Architecture**
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Node.js-%23339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express.js-%23000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
-  <img src="https://img.shields.io/badge/Hono-%23E36002?style=for-the-badge&logo=hono&logoColor=white" alt="Hono" />
-  <img src="https://img.shields.io/badge/Microservices-%23007ACC?style=for-the-badge&logoColor=white" alt="Microservices" />
-  <img src="https://img.shields.io/badge/API_Gateway-%236C757D?style=for-the-badge&logoColor=white" alt="API Gateway" />
-  <img src="https://img.shields.io/badge/PHP-%23777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/WordPress-%2321759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="WordPress" />
-</p>
-
-**Data**
-
-<p align="left">
-  <img src="https://img.shields.io/badge/PostgreSQL-%234169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Supabase-%233FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
-  <img src="https://img.shields.io/badge/MongoDB-%2347A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/DBeaver-%23382523?style=for-the-badge&logo=dbeaver&logoColor=white" alt="DBeaver" />
-</p>
-
-**DevOps & Cloud**
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Docker-%232496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-%232088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Cloudflare-%23F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
-  <img src="https://img.shields.io/badge/AWS_S3-%23569A31?style=for-the-badge&logo=amazons3&logoColor=white" alt="AWS S3" />
-  <img src="https://img.shields.io/badge/Vercel-%23000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-  <img src="https://img.shields.io/badge/Railway-%230B0D0E?style=for-the-badge&logo=railway&logoColor=white" alt="Railway" />
-  <img src="https://img.shields.io/badge/Render-%2346E3B7?style=for-the-badge&logo=render&logoColor=black" alt="Render" />
-</p>
-
-**Tools**
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Git-%23F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/Postman-%23FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
-  <img src="https://img.shields.io/badge/Cloudinary-%233448C5?style=for-the-badge&logo=cloudinary&logoColor=white" alt="Cloudinary" />
-</p>
+<sub>Also: microservices & API gateways · Railway · Render · Cloudinary · DBeaver</sub>
 
 ---
 
