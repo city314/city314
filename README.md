@@ -48,34 +48,16 @@ I'm a full stack developer. I like starting from a workflow people already have,
 
 ## Featured Projects
 
-<sub>All three are live in production. The source code is private, so the links go to the running sites.</sub>
+<sub>All three are live in production. The source code is private, so each card links to the running site.</sub>
 
-### [Flexiiform](https://flexiiform.vn/)
+<a href="https://flexiiform.vn/"><img width="100%" src="assets/project-flexiiform.svg" alt="Flexiiform (client project, live): company website and product catalogue for a tensile-membrane canopy manufacturer in five languages. WordPress, WooCommerce, PHP." /></a>
 
-<img src="https://img.shields.io/badge/client_project-live-C2410C?style=flat-square" alt="client project, live" />
+<a href="https://glampingtent.vn/"><img width="100%" src="assets/project-wild-duck.svg" alt="Wild Duck Glamping Tent (client project, live): e-commerce catalogue for modular glamping tents with a quote-request flow. WordPress, WooCommerce, PHP." /></a>
 
-Company website and product catalogue for a tensile-membrane canopy manufacturer. It runs in **five languages (VI / EN / KO / TH / ZH)** for customers across Asia, and every domain points to one main site so SEO isn't split across copies.
-
-`WordPress` `WooCommerce` `PHP` `i18n (5 languages)`
-
-### [Wild Duck Glamping Tent](https://glampingtent.vn/)
-
-<img src="https://img.shields.io/badge/client_project-live-C2410C?style=flat-square" alt="client project, live" />
-
-E-commerce catalogue for modular glamping tents sold to resorts and homestays, with five product categories and a full VI/EN storefront. Tents cost 160M–1.15B VND, too much for a normal cart checkout, so customers **request a quote** instead.
-
-`WordPress` `WooCommerce` `PHP` `i18n (VI/EN)`
-
-### [Lớp học Bi Bo](https://lophocbibo.cv/)
-
-<img src="https://img.shields.io/badge/personal_project-live-C2410C?style=flat-square" alt="personal project, live" />
-
-A free web app that gives primary-school teachers more than one way to run a lesson. A teacher writes **one question set and plays it as five different mini-games**, either on each child's device or on a single classroom projector when there aren't enough devices. Children join with a PIN and their name, so they don't need accounts.
-
-`React` `Vite` `Supabase (Postgres · Realtime · RLS)` `Cloudflare Workers` `Framer Motion`
+<a href="https://lophocbibo.cv/"><img width="100%" src="assets/project-lop-hoc-bi-bo.svg" alt="Lớp học Bi Bo (personal project, live): free web app where teachers play one question set as five mini-games. React, Vite, Supabase, Cloudflare Workers." /></a>
 
 <details>
-<summary><b>How it stays in sync</b></summary>
+<summary><b>How Lớp học Bi Bo stays in sync</b></summary>
 <br>
 
 - **The server decides everything.** Postgres functions grade the answers, and game phases follow server time, so a slow school laptop can't fall out of sync.
