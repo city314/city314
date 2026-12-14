@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:7C2D12,100:C2410C&height=170&section=header&text=Cong%20Tuan&fontColor=ffffff&fontSize=50&fontAlignY=40&desc=Full%20Stack%20Developer%20%C2%B7%20AI%20Agent%20Harnesses&descSize=18&descAlignY=66&animation=fadeIn" alt="Cong Tuan, Full Stack Developer" />
+  <img width="100%" src="assets/header.svg" alt="Cong Tuan, Full Stack Developer and AI agent harness builder" />
 </p>
 
 <p align="center">
@@ -13,6 +13,8 @@
   <a href="https://linkedin.com/in/công-tuấn-lê-040a52380/"><img src="https://img.shields.io/badge/LinkedIn-C2410C?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:lecongtuan03012004@gmail.com"><img src="https://img.shields.io/badge/Email-C2410C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
+
+<p align="center"><img width="100%" src="assets/divider.svg" alt="" /></p>
 
 ## About Me
 
@@ -41,6 +43,8 @@ I'm a full stack developer. I like starting from a workflow people already have,
 </table>
 
 **Ask me about** keeping a classroom of cheap laptops in sync with one server clock, or making AI coding agents follow your project's rules.
+
+<p align="center"><img width="100%" src="assets/divider.svg" alt="" /></p>
 
 ## Featured Projects
 
@@ -80,6 +84,8 @@ A free web app that gives primary-school teachers more than one way to run a les
 
 </details>
 
+<p align="center"><img width="100%" src="assets/divider.svg" alt="" /></p>
+
 ## Tech Stack
 
 <table>
@@ -98,6 +104,8 @@ A free web app that gives primary-school teachers more than one way to run a les
 
 <sub>Also: microservices & API gateways · Railway · Render · Cloudinary · DBeaver</sub>
 
+<p align="center"><img width="100%" src="assets/divider.svg" alt="" /></p>
+
 ## GitHub Stats
 
 <p align="center">
@@ -109,6 +117,8 @@ A free web app that gives primary-school teachers more than one way to run a les
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=city314&theme=github_dark" /><img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=city314&theme=github" alt="Most commit language" /></picture>
 </p>
 
----
+<p align="center"><img width="100%" src="assets/divider.svg" alt="" /></p>
 
-<p align="center"><i>Open to full stack, data engineering & AI tooling opportunities. Feel free to reach out.</i></p>
+<p align="center">
+  <img width="100%" src="assets/footer.svg" alt="Let's build something people keep using. Open to full stack, data engineering and AI tooling opportunities." />
+</p>

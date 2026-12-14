@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="36" viewBox="0 0 1000 36" role="presentation">
+<style>
+@keyframes fly { from { transform: translateX(-60px) } to { transform: translateX(1060px) } }
+@keyframes pulse { 0%,100% { opacity: .35 } 50% { opacity: .9 } }
+.comet { animation: fly 7s cubic-bezier(.45,.05,.55,.95) infinite }
+.dot { animation: pulse 3s ease-in-out infinite }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important } .comet { display: none } }
+</style>
+<defs>
+  <linearGradient id="line" x1="0" x2="1"><stop offset="0" stop-color="#C2410C" stop-opacity="0"/><stop offset=".5" stop-color="#C2410C" stop-opacity=".75"/><stop offset="1" stop-color="#C2410C" stop-opacity="0"/></linearGradient>
+  <linearGradient id="tail" x1="0" x2="1"><stop offset="0" stop-color="#FB923C" stop-opacity="0"/><stop offset="1" stop-color="#FB923C" stop-opacity=".9"/></linearGradient>
+  <radialGradient id="head"><stop offset="0" stop-color="#FED7AA"/><stop offset=".5" stop-color="#FB923C" stop-opacity=".8"/><stop offset="1" stop-color="#FB923C" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="0" y="17.25" width="1000" height="1.5" fill="url(#line)"/>
+<circle class="dot" cx="478.0" cy="18.0" r="2.5" fill="#C2410C"/>
+<circle class="dot" style="animation-delay:-1s" cx="500.0" cy="18.0" r="3.5" fill="#EA580C"/>
+<circle class="dot" style="animation-delay:-2s" cx="522.0" cy="18.0" r="2.5" fill="#C2410C"/>
+<g class="comet">
+  <rect x="-70" y="16.5" width="70" height="3" rx="1.5" fill="url(#tail)"/>
+  <circle cx="0" cy="18.0" r="9" fill="url(#head)"/>
+</g>
+</svg>
