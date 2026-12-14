@@ -44,49 +44,26 @@ I'm a full stack developer. I like starting from a workflow people already have,
 
 <sub>All three are live in production. The source code is private, so the links go to the running sites.</sub>
 
-<table>
-<tr>
-<td width="33%" valign="top">
+### 🏗️ [Flexiiform](https://flexiiform.vn/) &nbsp;<img src="https://img.shields.io/badge/live-42B883?style=flat-square" alt="live" /> <img src="https://img.shields.io/badge/client_project-35495E?style=flat-square" alt="client project" />
 
-### 🏗️ [Flexiiform](https://flexiiform.vn/)
-<img src="https://img.shields.io/badge/status-live-42B883?style=flat-square" alt="live" />
+Company website and product catalogue for a tensile-membrane canopy manufacturer. It runs in **five languages (VI / EN / KO / TH / ZH)** for customers across Asia, and every domain points to one main site so SEO isn't split across copies.
 
-<sub>*Client project · build & delivery*</sub>
+`WordPress` `WooCommerce` `PHP` `i18n (5 languages)`
 
-Company website and product catalogue for a tensile-membrane canopy manufacturer. It runs in **five languages (VI / EN / KO / TH / ZH)**, and every domain points to one main site so SEO isn't split.
+### ⛺ [Wild Duck Glamping Tent](https://glampingtent.vn/) &nbsp;<img src="https://img.shields.io/badge/live-42B883?style=flat-square" alt="live" /> <img src="https://img.shields.io/badge/client_project-35495E?style=flat-square" alt="client project" />
 
-`WordPress` `WooCommerce` `PHP` `i18n`
+E-commerce catalogue for modular glamping tents sold to resorts and homestays, with five product categories and a full VI/EN storefront. Tents cost 160M–1.15B VND, too much for a normal cart checkout, so customers **request a quote** instead.
 
-</td>
-<td width="33%" valign="top">
+`WordPress` `WooCommerce` `PHP` `i18n (VI/EN)`
 
-### ⛺ [Wild Duck Glamping](https://glampingtent.vn/)
-<img src="https://img.shields.io/badge/status-live-42B883?style=flat-square" alt="live" />
+### 🐝 [Lớp học Bi Bo](https://lophocbibo.cv/) &nbsp;<img src="https://img.shields.io/badge/live-42B883?style=flat-square" alt="live" /> <img src="https://img.shields.io/badge/personal_project-35495E?style=flat-square" alt="personal project" />
 
-<sub>*Client project · build & delivery*</sub>
+A free web app that gives primary-school teachers more than one way to run a lesson. A teacher writes **one question set and plays it as five different mini-games**, either on each child's device or on a single classroom projector when there aren't enough devices. Children join with a PIN and their name, so they don't need accounts.
 
-E-commerce catalogue for modular glamping tents sold to resorts and homestays: five product categories and a VI/EN storefront. Tents cost 160M–1.15B VND, so customers **request a quote** instead of checking out.
-
-`WordPress` `WooCommerce` `PHP` `i18n`
-
-</td>
-<td width="33%" valign="top">
-
-### 🐝 [Lớp học Bi Bo](https://lophocbibo.cv/)
-<img src="https://img.shields.io/badge/status-live-42B883?style=flat-square" alt="live" />
-
-<sub>*Personal project · free for teachers*</sub>
-
-Lets primary-school teachers write **one question set and play it as five mini-games**, on each child's device or on one classroom projector. Children join with a PIN and their name, with no accounts.
-
-`React` `Vite` `Supabase` `Cloudflare Workers`
-
-</td>
-</tr>
-</table>
+`React` `Vite` `Supabase (Postgres · Realtime · RLS)` `Cloudflare Workers` `Framer Motion`
 
 <details>
-<summary><b>How Lớp học Bi Bo stays in sync</b></summary>
+<summary><b>How it stays in sync</b></summary>
 <br>
 
 - **The server decides everything.** Postgres functions grade the answers, and game phases follow server time, so a slow school laptop can't fall out of sync.
