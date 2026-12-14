@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:14532D,100:18794E&height=190&section=header&text=Hi%2C%20I'm%20Cong%20Tuan&fontColor=ffffff&fontSize=46&fontAlignY=36&desc=Full%20Stack%20Developer%20%C2%B7%20AI%20Agent%20Harnesses&descSize=18&descAlignY=58" alt="Hi, I'm Cong Tuan" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=wave&color=0:14532D,100:18794E&height=190&section=header&text=Hi%2C%20I'm%20Cong%20Tuan&fontColor=ffffff&fontSize=46&fontAlignY=36&desc=Full%20Stack%20Developer%20%C2%B7%20AI%20Agent%20Harnesses&descSize=18&descAlignY=58" alt="Hi, I'm Cong Tuan" />
 </p>
 
 <p align="center">
@@ -116,5 +116,5 @@ A free web app that gives primary-school teachers more than one way to run a les
 </p>
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:18794E,100:14532D&height=110&section=footer" alt="" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=wave&color=0:18794E,100:14532D&height=110&section=footer" alt="" />
 </p>
