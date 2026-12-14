@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="211" height="57" viewBox="0 0 211 57" role="img" aria-label="Tech Stack">
+<defs>
+  <filter id="r" x="-5%" y="-30%" width="110%" height="160%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.035 0.6" numOctaves="2" seed="8" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="5" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</defs>
+<style>.b{fill:#B7EFD3} .d{fill:#4ADE9A} .t{fill:#1f2328} @media (prefers-color-scheme: dark){.b{fill:#1F6B4C} .d{fill:#18794E} .t{fill:#F0F6FC}}</style>
+<g filter="url(#r)">
+  <path class="b" d="M10.0,20.9 L24.5,20.6 L38.9,19.6 L53.4,18.3 L67.8,18.6 L82.3,17.8 L96.7,18.2 L111.2,15.4 L125.7,14.9 L140.1,17.1 L154.6,15.2 L169.0,18.7 L183.5,17.9 L197.9,18.9 Q206.9,28.7 191.9,42.4 L177.5,43.8 L163.0,44.6 L148.6,41.9 L134.1,41.7 L119.7,42.0 L105.2,40.3 L90.7,42.5 L76.3,45.0 L61.8,43.4 L47.4,44.1 L32.9,45.8 L18.5,46.2 L4.0,45.5 Q-2.0,36.2 10.0,20.9 Z"/>
+  <path class="d" d="M30.0,28.6 L43.8,29.2 L57.6,28.0 L71.4,28.9 L85.2,28.5 L99.0,26.1 L112.8,25.2 L126.6,25.1 L140.4,29.3 L154.1,28.0 L167.9,29.0 Q176.9,36.0 161.9,47.0 L148.1,47.6 L134.4,46.3 L120.6,42.7 L106.8,45.3 L93.0,45.6 L79.2,45.0 L65.4,48.3 L51.6,47.6 L37.8,46.9 L24.0,46.9 Q18.0,40.7 30.0,28.6 Z" opacity="0.35"/>
+</g>
+<text x="22" y="37.6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="30" font-weight="700" class="t">Tech Stack</text>
+</svg>
