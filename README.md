@@ -75,6 +75,10 @@ A free web app that gives primary-school teachers more than one way to run a les
 
 </details>
 
+**Hackathon** · [Buy or Wait?](https://github.com/city314/hackerrank-orchestrate-september26-challenges-buy-or-wait): **Top 12% (352 / 3,062)** at [HackerRank Orchestrate](https://www.hackerrank.com/hackerrank-orchestrate-september26), a 24-hour AI engineering hackathon. An affordability agent where a deterministic simulator does the arithmetic and the LLM only reads untrusted messages and payslip photos.
+
+`Python` `LLM agents` `Deterministic simulation`
+
 <p align="center"><img width="100%" src="assets/divider.svg" alt="" /></p>
 
 <p><img src="assets/h-stack.svg" height="40" alt="Tech Stack" /></p>
