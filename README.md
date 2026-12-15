@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/công-tuấn-lê-040a52380/"><img src="https://img.shields.io/badge/LinkedIn-7B61FF?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/c%C3%B4ng-tu%E1%BA%A5n-l%C3%AA-040a52380/"><img src="https://img.shields.io/badge/LinkedIn-7B61FF?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:lecongtuan03012004@gmail.com"><img src="https://img.shields.io/badge/Email-7B61FF?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
